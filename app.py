@@ -8,7 +8,7 @@ app = Flask(__name__)
 API_URL = "https://api.github.com/repos/yameen93/solar/contents/url.txt"
 
 headers = {
-    "Authorization": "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"
+    "Authorization": "Bearer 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"
 }
 # ==================
 
