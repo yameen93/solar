@@ -1,27 +1,42 @@
-from flask import Flask, redirect
+import base64
 import requests
+from flask import Flask, redirect
 
 app = Flask(__name__)
 
-# GitHub RAW url of url.txt
-URL_TXT_RAW = "https://raw.githubusercontent.com/yameen93/solar/main/url.txt"
+# ===== CONFIG =====
+API_URL = "https://api.github.com/repos/yameen93/solar/contents/url.txt"
 
-@app.route("/")
-def home():
+headers = {
+    "Authorization": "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"
+}
+# ==================
+
+def get_tunnel_url():
     try:
-        r = requests.get(URL_TXT_RAW, timeout=5)
-        base_url = r.text.strip()
-
-        if base_url.startswith("http"):
-            final_url = base_url.rstrip("/") + "/solar"
-            return redirect(final_url, code=302)
+        r = requests.get(API_URL, headers=headers)
+        if r.status_code == 200:
+            data = r.json()
+            content = base64.b64decode(data["content"]).decode("utf-8")
+            return content.strip()
         else:
-            return "Tunnel URL not available", 503
-
+            print("Error reading file:", r.text)
+            return None
     except Exception as e:
-        return f"Error: {e}", 500
+        print("Error:", e)
+        return None
 
 
-@app.route("/health")
-def health():
-    return "OK", 200
+# ===== ROUTE =====
+@app.route("/")
+def redirect_to_tunnel():
+    url = get_tunnel_url()
+    if url:
+        return redirect(url + "/solar")   # 🔥 AUTO REDIRECT
+    else:
+        return "Error fetching tunnel URL"
+
+
+# ===== RUN =====
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=5000)
