@@ -1,1 +1,1 @@
-https://ease-landscape-edt-levy.trycloudflare.com
+https://api.trycloudflare.com
