@@ -1,1 +1,1 @@
-https://risks-peninsula-personnel-definition.trycloudflare.com
+https://api.trycloudflare.com
