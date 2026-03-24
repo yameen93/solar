@@ -1,1 +1,1 @@
-https://thee-florists-leading-muscles.trycloudflare.com
+https://api.trycloudflare.com
