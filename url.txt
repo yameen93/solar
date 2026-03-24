@@ -1,1 +1,1 @@
-https://surname-diploma-snow-vision.trycloudflare.com
+https://api.trycloudflare.com
