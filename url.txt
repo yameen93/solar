@@ -1,1 +1,1 @@
-https://puerto-mention-display-personalized.trycloudflare.com
+https://api.trycloudflare.com
