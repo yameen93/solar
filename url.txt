@@ -1,1 +1,1 @@
-https://recipients-three-implementing-robertson.trycloudflare.com
+https://api.trycloudflare.com
