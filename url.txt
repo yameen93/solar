@@ -1,1 +1,1 @@
-https://faq-geek-fairfield-surround.trycloudflare.com
+https://api.trycloudflare.com
