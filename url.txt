@@ -1,1 +1,1 @@
-https://seats-supplied-exploring-contractors.trycloudflare.com
+https://api.trycloudflare.com
