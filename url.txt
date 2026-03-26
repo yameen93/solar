@@ -1,1 +1,1 @@
-https://financial-developed-dedicated-selling.trycloudflare.com
+https://api.trycloudflare.com
