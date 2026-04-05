@@ -1,1 +1,1 @@
-https://dollar-wrestling-driven-wifi.trycloudflare.com
+https://api.trycloudflare.com
