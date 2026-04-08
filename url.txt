@@ -1,1 +1,1 @@
-https://outside-metropolitan-gotta-controlling.trycloudflare.com
+https://api.trycloudflare.com
