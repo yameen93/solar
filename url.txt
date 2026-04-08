@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://compound-medal-korea-wage.trycloudflare.com
