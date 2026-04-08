@@ -1,1 +1,1 @@
-https://dual-word-inclusion-thoughts.trycloudflare.com
+https://api.trycloudflare.com
