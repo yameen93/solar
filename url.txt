@@ -1,1 +1,1 @@
-https://jesus-supply-undo-monsters.trycloudflare.com
+https://api.trycloudflare.com
