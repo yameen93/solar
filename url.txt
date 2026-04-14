@@ -1,1 +1,1 @@
-https://knowledgestorm-thousands-software-insulin.trycloudflare.com
+https://api.trycloudflare.com
