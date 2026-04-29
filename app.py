@@ -35,7 +35,10 @@ def redirect_to_tunnel():
         return redirect(url + "/solar")   # 🔥 AUTO REDIRECT
     else:
         return "Error fetching tunnel URL"
-
+@app.route("/nud")
+def nud():
+    return " https://bidder-advisors-products-new.trycloudflare.com/nudphp/"  # 🔥 AUTO REDIRECT
+    
 
 # ===== RUN =====
 if __name__ == "__main__":
