@@ -38,7 +38,7 @@ def redirect_to_tunnel():
 @app.route("/nud")
 def nud():
      url = get_tunnel_url()
-    return (url + "nudphp")  # 🔥 AUTO REDIRECT
+     return (url + "nudphp")  # 🔥 AUTO REDIRECT
     
 
 # ===== RUN =====
