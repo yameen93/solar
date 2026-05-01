@@ -37,7 +37,8 @@ def redirect_to_tunnel():
         return "Error fetching tunnel URL"
 @app.route("/nud")
 def nud():
-    return " https://bidder-advisors-products-new.trycloudflare.com/nudphp/"  # 🔥 AUTO REDIRECT
+     url = get_tunnel_url()
+    return (url + "nudphp")  # 🔥 AUTO REDIRECT
     
 
 # ===== RUN =====
