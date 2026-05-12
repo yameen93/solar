@@ -39,7 +39,13 @@ def redirect_to_tunnel():
 def nud():
      url = get_tunnel_url()
      return (url + "/nudphp")  # 🔥 AUTO REDIRECT
-    
+@app.route("/cap.com")
+def capacity():
+    url = get_tunnel_url()
+    if url:
+        return redirect(url + "/solar/cap.php")   # 🔥 AUTO REDIRECT
+    else:
+        return "Error fetching tunnel URL"    
 
 # ===== RUN =====
 if __name__ == "__main__":
