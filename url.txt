@@ -1,1 +1,1 @@
-https://drug-fat-carbon-corporation.trycloudflare.com
+https://api.trycloudflare.com
