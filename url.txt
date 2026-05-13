@@ -1,1 +1,1 @@
-https://diet-usb-allocated-merchants.trycloudflare.com
+https://api.trycloudflare.com
