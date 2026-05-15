@@ -1,1 +1,1 @@
-https://turning-puts-disciplines-albuquerque.trycloudflare.com
+https://api.trycloudflare.com
