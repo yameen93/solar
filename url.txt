@@ -1,1 +1,1 @@
-https://sierra-thin-honey-urban.trycloudflare.com
+https://api.trycloudflare.com
