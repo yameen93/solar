@@ -1,1 +1,1 @@
-https://variation-stopping-rca-draft.trycloudflare.com
+https://api.trycloudflare.com
