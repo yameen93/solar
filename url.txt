@@ -1,1 +1,1 @@
-https://separated-richmond-swap-upc.trycloudflare.com
+https://api.trycloudflare.com
