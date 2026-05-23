@@ -1,1 +1,1 @@
-https://jazz-giants-stamp-trustee.trycloudflare.com
+https://api.trycloudflare.com
