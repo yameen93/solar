@@ -1,1 +1,1 @@
-https://actress-casey-spot-whale.trycloudflare.com
+https://api.trycloudflare.com
