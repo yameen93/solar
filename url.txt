@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://heroes-scoop-consecutive-pike.trycloudflare.com
