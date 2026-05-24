@@ -1,1 +1,1 @@
-https://analysis-thrown-mustang-mostly.trycloudflare.com
+https://api.trycloudflare.com
