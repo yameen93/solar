@@ -1,1 +1,1 @@
-https://albums-tutorials-tcp-universal.trycloudflare.com
+https://api.trycloudflare.com
