@@ -1,1 +1,1 @@
-https://unity-kenneth-proved-insured.trycloudflare.com
+https://api.trycloudflare.com
