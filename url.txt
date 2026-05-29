@@ -1,1 +1,1 @@
-https://won-temperature-focal-authorities.trycloudflare.com
+https://api.trycloudflare.com
