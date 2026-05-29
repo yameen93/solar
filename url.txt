@@ -1,1 +1,1 @@
-https://roads-knitting-senate-advertise.trycloudflare.com
+https://api.trycloudflare.com
