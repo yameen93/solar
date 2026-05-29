@@ -1,1 +1,1 @@
-https://optimal-dude-andale-crafts.trycloudflare.com
+https://api.trycloudflare.com
