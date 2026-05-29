@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://via-jets-reporters-ala.trycloudflare.com
