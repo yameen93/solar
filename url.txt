@@ -1,1 +1,1 @@
-https://sentences-nerve-rate-pix.trycloudflare.com
+https://api.trycloudflare.com
