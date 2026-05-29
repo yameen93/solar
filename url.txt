@@ -1,1 +1,1 @@
-https://webshots-corporation-contractors-specialists.trycloudflare.com
+https://api.trycloudflare.com
