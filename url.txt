@@ -1,1 +1,1 @@
-https://chorus-ringtone-beneath-myers.trycloudflare.com
+https://api.trycloudflare.com
