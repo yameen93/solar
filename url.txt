@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://indoor-floor-consumption-examples.trycloudflare.com
