@@ -1,1 +1,1 @@
-https://undefined-follow-ten-nurses.trycloudflare.com
+https://api.trycloudflare.com
