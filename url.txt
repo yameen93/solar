@@ -1,1 +1,1 @@
-https://competitions-tony-obligations-knives.trycloudflare.com
+https://api.trycloudflare.com
