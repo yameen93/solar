@@ -1,1 +1,1 @@
-https://sam-techrepublic-sig-alternatives.trycloudflare.com
+https://api.trycloudflare.com
