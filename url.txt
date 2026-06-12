@@ -1,1 +1,1 @@
-https://ccd-hobbies-videos-sons.trycloudflare.com
+https://api.trycloudflare.com
