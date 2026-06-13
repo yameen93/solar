@@ -1,1 +1,1 @@
-https://apparently-duration-spin-fashion.trycloudflare.com
+https://api.trycloudflare.com
