@@ -1,1 +1,1 @@
-https://action-crm-railroad-celebration.trycloudflare.com
+https://api.trycloudflare.com
