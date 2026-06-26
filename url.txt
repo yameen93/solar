@@ -1,1 +1,1 @@
-https://chevy-luis-chris-split.trycloudflare.com
+https://api.trycloudflare.com
