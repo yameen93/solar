@@ -1,1 +1,1 @@
-https://growth-wrap-tales-stanley.trycloudflare.com
+https://api.trycloudflare.com
