@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://thereof-cosmetic-search-dog.trycloudflare.com
