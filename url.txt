@@ -1,1 +1,1 @@
-https://equal-combining-showing-signal.trycloudflare.com
+https://api.trycloudflare.com
