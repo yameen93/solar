@@ -1,1 +1,1 @@
-https://bosnia-talked-beth-values.trycloudflare.com
+https://api.trycloudflare.com
