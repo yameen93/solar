@@ -1,1 +1,1 @@
-https://gsm-content-prior-hosting.trycloudflare.com
+https://api.trycloudflare.com
