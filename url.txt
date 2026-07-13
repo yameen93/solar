@@ -1,1 +1,1 @@
-https://wine-psp-briefing-designated.trycloudflare.com
+https://api.trycloudflare.com
