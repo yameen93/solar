@@ -1,1 +1,1 @@
-https://jones-politicians-safari-fought.trycloudflare.com
+https://api.trycloudflare.com
