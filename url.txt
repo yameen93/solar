@@ -1,1 +1,1 @@
-https://forty-factory-referenced-univ.trycloudflare.com
+https://api.trycloudflare.com
