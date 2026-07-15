@@ -1,1 +1,1 @@
-https://parts-treasures-enhance-hollow.trycloudflare.com
+https://api.trycloudflare.com
