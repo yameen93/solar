@@ -1,1 +1,1 @@
-https://poll-lake-borders-spears.trycloudflare.com
+https://api.trycloudflare.com
