@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://shame-chains-rays-teachers.trycloudflare.com
