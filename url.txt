@@ -1,1 +1,1 @@
-https://cir-beijing-sofa-avi.trycloudflare.com
+https://api.trycloudflare.com
