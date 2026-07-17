@@ -1,1 +1,1 @@
-https://covering-notices-plots-viewpicture.trycloudflare.com
+https://api.trycloudflare.com
