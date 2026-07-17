@@ -36,7 +36,7 @@ def redirect_to_tunnel():
     else:
         return "Error fetching tunnel URL"
 @app.route("/AI")
-def redirect_to_tunnel():
+def AI():
     url = get_tunnel_url()
     if url:
         return redirect(url + "/solar/realtime_api.php")   # 🔥 AUTO REDIRECT
