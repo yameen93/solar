@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://cottages-hampton-annotation-norm.trycloudflare.com
