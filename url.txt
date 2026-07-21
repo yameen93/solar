@@ -1,1 +1,1 @@
-https://cookies-makers-apollo-randy.trycloudflare.com
+https://api.trycloudflare.com
