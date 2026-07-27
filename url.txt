@@ -1,1 +1,1 @@
-https://retirement-blake-engines-edward.trycloudflare.com
+https://api.trycloudflare.com
