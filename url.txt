@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://won-warnings-loc-thanksgiving.trycloudflare.com
