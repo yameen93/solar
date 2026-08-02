@@ -1,1 +1,1 @@
-https://packages-females-cafe-stream.trycloudflare.com
+https://api.trycloudflare.com
