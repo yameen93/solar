@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://cowboy-frontier-hosts-gene.trycloudflare.com
