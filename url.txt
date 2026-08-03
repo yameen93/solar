@@ -1,1 +1,1 @@
-https://combat-muze-furniture-bedrooms.trycloudflare.com
+https://api.trycloudflare.com
