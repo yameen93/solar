@@ -1,1 +1,1 @@
-https://lonely-seating-legislative-hwy.trycloudflare.com
+https://api.trycloudflare.com
