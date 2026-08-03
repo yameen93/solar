@@ -1,1 +1,1 @@
-https://anymore-ranks-knee-neither.trycloudflare.com
+https://api.trycloudflare.com
