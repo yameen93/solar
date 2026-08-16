@@ -1,1 +1,1 @@
-https://antarctica-patterns-edition-infants.trycloudflare.com
+https://api.trycloudflare.com
