@@ -1,1 +1,1 @@
-https://utilities-teachers-feeding-birmingham.trycloudflare.com
+https://api.trycloudflare.com
