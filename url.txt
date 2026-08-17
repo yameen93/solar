@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://electricity-prisoner-agreements-ampland.trycloudflare.com
