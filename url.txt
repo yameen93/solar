@@ -1,1 +1,1 @@
-https://busy-correlation-national-bye.trycloudflare.com
+https://api.trycloudflare.com
