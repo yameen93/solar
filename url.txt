@@ -1,1 +1,1 @@
-https://athletes-difficulty-corp-electronics.trycloudflare.com
+https://api.trycloudflare.com
