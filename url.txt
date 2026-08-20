@@ -1,1 +1,1 @@
-https://hills-ceremony-cyber-kit.trycloudflare.com
+https://api.trycloudflare.com
