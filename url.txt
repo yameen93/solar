@@ -1,1 +1,1 @@
-https://informed-completion-rosa-rain.trycloudflare.com
+https://api.trycloudflare.com
