@@ -1,1 +1,1 @@
-https://behavioral-defines-zealand-minute.trycloudflare.com
+https://api.trycloudflare.com
