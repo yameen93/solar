@@ -1,1 +1,1 @@
-https://oakland-mailman-falling-newcastle.trycloudflare.com
+https://api.trycloudflare.com
