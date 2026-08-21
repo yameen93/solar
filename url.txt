@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://blocking-kid-raymond-decade.trycloudflare.com
