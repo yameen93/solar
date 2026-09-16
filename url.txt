@@ -1,1 +1,1 @@
-https://naples-sharp-restrict-consultancy.trycloudflare.com
+https://api.trycloudflare.com
