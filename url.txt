@@ -1,1 +1,1 @@
-https://literary-ser-filling-peninsula.trycloudflare.com
+https://api.trycloudflare.com
