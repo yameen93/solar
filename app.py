@@ -39,7 +39,7 @@ def redirect_to_tunnel():
 @app.route('/AF')
 def Audiosfm():
     return """<div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)">
-    <button onclick="navigator.clipboard.writeText('https://audiosfm.online/index1.php').then(()=>this.innerText='Copied!')">Copy Link</button></div>"""
+    <button onclick="navigator.clipboard.writeText('https://audiosfm.online/index1.php').then(()=>this.innerText='Copied!')">https://audiosfm.online/index1.php</button></div>"""
 
 
 @app.route("/AI")
