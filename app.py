@@ -35,9 +35,13 @@ def redirect_to_tunnel():
         return redirect(url + "/solar")   # 🔥 AUTO REDIRECT
     else:
         return "Error fetching tunnel URL"
+
 @app.route('/AF')
 def Audiosfm():
-    return '<div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center"><button onclick="navigator.clipboard.writeText(\'https://audiosfm.online/index1.php'\).then(()=>this.innerText=\'Copied!\')">Copy Link</button></div>'
+    return """<div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)">
+    <button onclick="navigator.clipboard.writeText('https://audiosfm.online/index1.php').then(()=>this.innerText='Copied!')">Copy Link</button></div>"""
+
+
 @app.route("/AI")
 def AI():
     url = get_tunnel_url()
