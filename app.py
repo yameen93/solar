@@ -35,6 +35,14 @@ def redirect_to_tunnel():
         return redirect(url + "/solar")   # 🔥 AUTO REDIRECT
     else:
         return "Error fetching tunnel URL"
+@app.route("/AF")
+def Audiosfm():
+    url = https://audiosfm.online
+    if url:
+        return(url)   # 🔥 AUTO REDIRECT
+        return redirect(url)   # 🔥 AUTO REDIRECT       
+    else:
+        return "Error fetching tunnel URL"
 @app.route("/AI")
 def AI():
     url = get_tunnel_url()
