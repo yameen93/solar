@@ -37,7 +37,7 @@ def redirect_to_tunnel():
         return "Error fetching tunnel URL"
 @app.route("/AF")
 def Audiosfm():
-    url = https://audiosfm.online
+    url = "https://audiosfm.online"
     if url:
         return(url)   # 🔥 AUTO REDIRECT
         return redirect(url)   # 🔥 AUTO REDIRECT       
