@@ -37,12 +37,7 @@ def redirect_to_tunnel():
         return "Error fetching tunnel URL"
 @app.route('/AF')
 def Audiosfm():
-    url = "https://audiosfm.online"
-    return f'''
-    <p><b>Link:</b> {url}</p>
-    <a href="{url}" target="_blank" style="padding:10px; background:blue; color:white; text-decoration:none;">Go To</a>
-    <button onclick="navigator.clipboard.writeText('{url}'); this.innerText='Copied';" style="padding:10px;">Copy</button>
-    '''
+    return '<div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center"><button onclick="navigator.clipboard.writeText(\'https://audiosfm.online/index1.php').then(()=>this.innerText=\'Copied!\')">Copy Link</button></div>'
 @app.route("/AI")
 def AI():
     url = get_tunnel_url()
