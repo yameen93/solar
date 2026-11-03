@@ -39,7 +39,7 @@ def redirect_to_tunnel():
 @app.route('/AF')
 def Audiosfm():
     return """<div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)">
-    <button onclick="navigator.clipboard.writeText('working on new domin don't worry').then(()=>this.innerText='Copied!')">working on new domin don't worry</button></div>"""
+    <button onclick="navigator.clipboard.writeText('http://34.51.26.216').then(()=>this.innerText='Copied!')">http://34.51.26.216</button></div>"""
 
 
 @app.route("/AI")
