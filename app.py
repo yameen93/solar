@@ -39,7 +39,11 @@ def redirect_to_tunnel():
 @app.route('/AF')
 def Audiosfm():
      url = get_tunnel_url()
-     webbrowser.open(url)
+     if url:
+        # 1. FIXED: webbrowser.open() hatakar redirect lagaya kyunki aap already browser par hain
+        return redirect(url) 
+    else:
+        return "Error fetching "
 
 
 @app.route("/AI")
