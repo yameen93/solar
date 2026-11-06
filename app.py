@@ -42,7 +42,7 @@ def Audiosfm():
      if url:
         # 1. FIXED: webbrowser.open() hatakar redirect lagaya kyunki aap already browser par hain
         return redirect(url) 
-    else:
+     else:
         return "Error fetching "
 
 
