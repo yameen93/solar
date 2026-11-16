@@ -1,1 +1,1 @@
-https://santa-verde-palace-grip.trycloudflare.com
+https://api.trycloudflare.com
