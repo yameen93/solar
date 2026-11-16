@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://lucia-egg-legacy-personalized.trycloudflare.com
