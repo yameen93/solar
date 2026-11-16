@@ -1,1 +1,1 @@
-https://varieties-arranged-between-drums.trycloudflare.com
+https://api.trycloudflare.com
