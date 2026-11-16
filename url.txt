@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://automation-banners-define-activity.trycloudflare.com
