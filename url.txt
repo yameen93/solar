@@ -1,1 +1,1 @@
-https://frame-church-accessed-styles.trycloudflare.com
+https://api.trycloudflare.com
