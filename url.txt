@@ -1,1 +1,1 @@
-https://movements-blocked-extensive-shakira.trycloudflare.com
+https://api.trycloudflare.com
