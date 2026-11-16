@@ -1,1 +1,1 @@
-https://alumni-productions-cant-blessed.trycloudflare.com
+https://api.trycloudflare.com
