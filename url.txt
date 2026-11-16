@@ -1,1 +1,1 @@
-https://elevation-received-gardens-responsibilities.trycloudflare.com
+https://api.trycloudflare.com
