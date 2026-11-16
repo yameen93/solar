@@ -1,1 +1,1 @@
-https://guitars-offline-clean-livecam.trycloudflare.com
+https://api.trycloudflare.com
