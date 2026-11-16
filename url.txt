@@ -1,1 +1,1 @@
-https://beijing-courts-figure-wet.trycloudflare.com
+https://api.trycloudflare.com
