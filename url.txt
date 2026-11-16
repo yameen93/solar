@@ -1,1 +1,1 @@
-https://inside-feeding-not-procedures.trycloudflare.com
+https://api.trycloudflare.com
