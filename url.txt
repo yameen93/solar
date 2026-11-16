@@ -1,1 +1,1 @@
-https://sauce-big-thats-yorkshire.trycloudflare.com
+https://api.trycloudflare.com
