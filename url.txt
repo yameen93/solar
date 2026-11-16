@@ -1,1 +1,1 @@
-https://residence-reprints-detail-affairs.trycloudflare.com
+https://api.trycloudflare.com
