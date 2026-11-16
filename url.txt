@@ -1,1 +1,1 @@
-https://fathers-consistent-revisions-lance.trycloudflare.com
+https://api.trycloudflare.com
