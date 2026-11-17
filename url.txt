@@ -1,1 +1,1 @@
-https://jill-algorithm-johnston-feedback.trycloudflare.com
+https://api.trycloudflare.com
