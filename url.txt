@@ -1,1 +1,1 @@
-https://waters-law-updated-hung.trycloudflare.com
+https://api.trycloudflare.com
