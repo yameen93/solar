@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://provider-obvious-basics-consequences.trycloudflare.com
