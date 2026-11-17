@@ -1,1 +1,1 @@
-https://hoped-heating-continue-fishing.trycloudflare.com
+https://api.trycloudflare.com
