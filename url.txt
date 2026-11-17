@@ -1,1 +1,1 @@
-https://bay-mainstream-lyrics-ide.trycloudflare.com
+https://api.trycloudflare.com
