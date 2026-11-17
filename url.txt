@@ -1,1 +1,1 @@
-https://lens-sleep-nathan-maintaining.trycloudflare.com
+https://api.trycloudflare.com
