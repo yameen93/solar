@@ -1,1 +1,1 @@
-https://pregnant-boats-oak-robertson.trycloudflare.com
+https://api.trycloudflare.com
