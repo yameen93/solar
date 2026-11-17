@@ -1,1 +1,1 @@
-https://strong-baseline-additionally-aid.trycloudflare.com
+https://api.trycloudflare.com
