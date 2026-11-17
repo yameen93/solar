@@ -1,1 +1,1 @@
-https://snap-arranged-legislation-interview.trycloudflare.com
+https://api.trycloudflare.com
