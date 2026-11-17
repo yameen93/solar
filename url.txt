@@ -1,1 +1,1 @@
-https://wishing-advertiser-petite-public.trycloudflare.com
+https://api.trycloudflare.com
