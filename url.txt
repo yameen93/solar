@@ -1,1 +1,1 @@
-https://occupied-ultimately-planned-example.trycloudflare.com
+https://api.trycloudflare.com
