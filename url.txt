@@ -1,1 +1,1 @@
-https://people-scanners-vessels-demonstrate.trycloudflare.com
+https://api.trycloudflare.com
