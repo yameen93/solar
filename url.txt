@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://notify-russia-classics-quantitative.trycloudflare.com
