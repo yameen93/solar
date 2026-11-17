@@ -1,1 +1,1 @@
-https://schema-combinations-ids-entirely.trycloudflare.com
+https://api.trycloudflare.com
