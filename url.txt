@@ -1,1 +1,1 @@
-https://among-invitation-mounts-cassette.trycloudflare.com
+https://api.trycloudflare.com
