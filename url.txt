@@ -1,1 +1,1 @@
-https://wires-viewer-ski-invitations.trycloudflare.com
+https://api.trycloudflare.com
