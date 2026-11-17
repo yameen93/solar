@@ -1,1 +1,1 @@
-https://coding-organised-brass-throwing.trycloudflare.com
+https://api.trycloudflare.com
