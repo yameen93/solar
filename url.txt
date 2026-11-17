@@ -1,1 +1,1 @@
-https://mile-guided-dakota-wrestling.trycloudflare.com
+https://api.trycloudflare.com
