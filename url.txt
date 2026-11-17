@@ -1,1 +1,1 @@
-https://unit-coleman-stick-greensboro.trycloudflare.com
+https://api.trycloudflare.com
