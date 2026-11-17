@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://coins-already-cancel-frame.trycloudflare.com
