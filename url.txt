@@ -1,1 +1,1 @@
-https://increasing-activated-particles-pre.trycloudflare.com
+https://api.trycloudflare.com
