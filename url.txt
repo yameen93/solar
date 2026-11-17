@@ -1,1 +1,1 @@
-https://rover-klein-guards-jeremy.trycloudflare.com
+https://api.trycloudflare.com
