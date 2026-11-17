@@ -1,1 +1,1 @@
-https://pieces-loops-stewart-depend.trycloudflare.com
+https://api.trycloudflare.com
