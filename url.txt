@@ -1,1 +1,1 @@
-https://ate-dispatched-oliver-beaches.trycloudflare.com
+https://api.trycloudflare.com
