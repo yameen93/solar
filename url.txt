@@ -1,1 +1,1 @@
-https://sat-anna-castle-fotos.trycloudflare.com
+https://api.trycloudflare.com
