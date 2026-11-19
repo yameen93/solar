@@ -1,1 +1,1 @@
-https://utilization-hose-guam-cardiff.trycloudflare.com
+https://api.trycloudflare.com
