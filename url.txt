@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://modelling-assistant-core-warehouse.trycloudflare.com
