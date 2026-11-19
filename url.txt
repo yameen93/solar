@@ -1,1 +1,1 @@
-https://garmin-gorgeous-comparing-camps.trycloudflare.com
+https://api.trycloudflare.com
