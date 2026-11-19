@@ -1,1 +1,1 @@
-https://throws-aged-inclusive-perceived.trycloudflare.com
+https://api.trycloudflare.com
