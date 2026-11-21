@@ -1,1 +1,1 @@
-https://iron-lace-accepting-remainder.trycloudflare.com
+https://api.trycloudflare.com
