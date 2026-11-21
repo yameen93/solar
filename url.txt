@@ -1,1 +1,1 @@
-https://tracy-corner-onto-roll.trycloudflare.com
+https://api.trycloudflare.com
