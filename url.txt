@@ -1,1 +1,1 @@
-https://subject-wichita-analyses-committee.trycloudflare.com
+https://api.trycloudflare.com
