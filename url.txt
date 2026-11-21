@@ -1,1 +1,1 @@
-https://measures-manhattan-hold-johnny.trycloudflare.com
+https://api.trycloudflare.com
