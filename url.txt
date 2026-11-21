@@ -1,1 +1,1 @@
-https://whilst-your-filing-essentially.trycloudflare.com
+https://api.trycloudflare.com
