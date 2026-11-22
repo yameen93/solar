@@ -1,1 +1,1 @@
-https://directory-identical-ref-elite.trycloudflare.com
+https://api.trycloudflare.com
