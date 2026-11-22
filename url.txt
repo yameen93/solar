@@ -1,1 +1,1 @@
-https://hunter-accessing-coaches-stem.trycloudflare.com
+https://api.trycloudflare.com
