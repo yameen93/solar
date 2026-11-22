@@ -1,1 +1,1 @@
-https://trusts-tony-aims-charts.trycloudflare.com
+https://api.trycloudflare.com
