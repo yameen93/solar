@@ -1,1 +1,1 @@
-https://fame-connector-momentum-cod.trycloudflare.com
+https://api.trycloudflare.com
