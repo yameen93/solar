@@ -1,1 +1,1 @@
-https://nutrition-damages-clan-associate.trycloudflare.com
+https://api.trycloudflare.com
