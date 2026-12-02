@@ -1,1 +1,1 @@
-https://airline-nicholas-zero-candidates.trycloudflare.com
+https://api.trycloudflare.com
