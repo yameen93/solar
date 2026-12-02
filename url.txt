@@ -1,1 +1,1 @@
-https://equity-hand-capabilities-licenses.trycloudflare.com
+https://api.trycloudflare.com
