@@ -1,1 +1,1 @@
-https://dna-remains-introduction-massage.trycloudflare.com
+https://api.trycloudflare.com
