@@ -1,1 +1,1 @@
-https://absorption-tracker-flowers-casting.trycloudflare.com
+https://api.trycloudflare.com
