@@ -1,1 +1,1 @@
-https://journals-albert-shapes-liability.trycloudflare.com
+https://api.trycloudflare.com
