@@ -1,1 +1,1 @@
-https://operating-hire-engage-stays.trycloudflare.com
+https://api.trycloudflare.com
