@@ -1,1 +1,1 @@
-https://fifteen-alert-maximum-peterson.trycloudflare.com
+https://api.trycloudflare.com
