@@ -1,1 +1,1 @@
-https://ending-thermal-numbers-pci.trycloudflare.com
+https://api.trycloudflare.com
