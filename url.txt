@@ -1,1 +1,1 @@
-https://whats-submitted-patent-clause.trycloudflare.com
+https://api.trycloudflare.com
