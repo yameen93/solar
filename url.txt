@@ -1,1 +1,1 @@
-https://their-stick-attitude-categories.trycloudflare.com
+https://api.trycloudflare.com
