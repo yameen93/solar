@@ -1,1 +1,1 @@
-https://missouri-micro-cbs-rica.trycloudflare.com
+https://api.trycloudflare.com
