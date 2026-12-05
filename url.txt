@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://regard-tech-resolve-paste.trycloudflare.com
