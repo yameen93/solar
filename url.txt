@@ -1,1 +1,1 @@
-https://transmission-vids-subtle-penguin.trycloudflare.com
+https://api.trycloudflare.com
