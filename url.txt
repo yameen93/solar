@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://migration-accomplish-taste-developer.trycloudflare.com
