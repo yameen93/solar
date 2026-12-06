@@ -1,1 +1,1 @@
-https://feb-yeast-schedules-dividend.trycloudflare.com
+https://api.trycloudflare.com
