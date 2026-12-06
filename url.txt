@@ -1,1 +1,1 @@
-https://oem-winds-cultures-consist.trycloudflare.com
+https://api.trycloudflare.com
