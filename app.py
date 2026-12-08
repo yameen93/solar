@@ -1,8 +1,7 @@
 import base64
 import requests
 from flask import Flask, redirect
-import time
-import requests
+
 
 app = Flask(__name__)
 
@@ -17,7 +16,7 @@ headers = {
 }
 # ==================
 
-def get_tunnel_urlOLD():
+def get_tunnel_url():
     try:
         r = requests.get(API_URL, headers=headers)
         if r.status_code == 200:
@@ -32,36 +31,7 @@ def get_tunnel_urlOLD():
         return None
 
 
-RAW_URL = "https://raw.githubusercontent.com/yameen93/solar/main/url.txt"
 
-def get_tunnel_url():
-    try:
-        # Har request ke liye unique URL
-        cache_buster = time.time_ns()
-
-        r = requests.get(
-            f"{RAW_URL}?nocache={cache_buster}",
-            headers={
-                "Cache-Control": "no-cache, no-store, must-revalidate",
-                "Pragma": "no-cache"
-            },
-            timeout=15
-        )
-
-        r.raise_for_status()
-
-        new_url = r.text.strip().rstrip("/")
-
-        if not new_url.startswith(("https://", "http://")):
-            print("Invalid URL in url.txt:", new_url)
-            return None
-
-        print("Latest GitHub URL:", new_url)
-        return new_url
-
-    except Exception as e:
-        print("GitHub URL read error:", e)
-        return None
 
 
 # ===== ROUTE =====
