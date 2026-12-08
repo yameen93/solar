@@ -62,7 +62,7 @@ def AI():
         return "Error fetching tunnel URL"
 @app.route("/nud")
 def nud():
-     url = https://github.com/yameen93/solar/blob/main/url.txt #get_tunnel_url()
+     url = get_tunnel_url()
      return (url + "/nudphp")  # 🔥 AUTO REDIRECT
 @app.route("/cap.com")
 def capacity():
