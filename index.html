@@ -9,7 +9,9 @@
     <p id="status">Connecting to Solar Dashboard...</p>
 
     <script>
-        fetch('./url.txt?t=' + Date.now())
+        fetch('https://raw.githubusercontent.com/yameen93/solar/main/url.txt?t=' + Date.now(), {
+    cache: 'no-store'
+    })
             .then(response => {
                 if (!response.ok) throw new Error('URL file not found');
                 return response.text();
