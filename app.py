@@ -12,7 +12,7 @@ headers = {
 }
 # ==================
 
-def get_tunnel_url():
+def get_tunnel_urlOLD():
     try:
         r = requests.get(API_URL, headers=headers)
         if r.status_code == 200:
@@ -25,7 +25,22 @@ def get_tunnel_url():
     except Exception as e:
         print("Error:", e)
         return None
+def get_tunnel_url():
+    try:
+        r = requests.get(
+            "https://raw.githubusercontent.com/yameen93/solar/main/url.txt",
+            timeout=10
+        )
 
+        if r.status_code == 200:
+            return r.text.strip().rstrip("/")
+        else:
+            print("Error reading file:", r.status_code, r.text)
+            return None
+
+    except Exception as e:
+        print("Error:", e)
+        return None
 
 # ===== ROUTE =====
 @app.route("/")
