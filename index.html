@@ -3,112 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Solar Dashboard</title>
-
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            background: #0f172a;
-            color: white;
-            font-family: Arial, sans-serif;
-        }
-
-        .container {
-            text-align: center;
-            padding: 30px;
-        }
-
-        .loader {
-            width: 45px;
-            height: 45px;
-            border: 4px solid #334155;
-            border-top-color: #38bdf8;
-            border-radius: 50%;
-            animation: spin 1s linear infinite;
-            margin: 0 auto 20px;
-        }
-
-        @keyframes spin {
-            to {
-                transform: rotate(360deg);
-            }
-        }
-
-        #status {
-            font-size: 15px;
-            color: #cbd5e1;
-        }
-    </style>
+    <title>Redirecting...</title>
 </head>
-
 <body>
-
-<div class="container">
-    <div class="loader"></div>
     <p id="status">Connecting to Solar Dashboard...</p>
-</div>
 
-<script>
-const URL_FILE =
-    'https://raw.githubusercontent.com/yameen93/solar/main/url.txt';
+    <script>
+        fetch('./url.txt?t=' + Date.now())
+            .then(response => {
+                if (!response.ok) throw new Error('URL file not found');
+                return response.text();
+            })
+            .then(url => {
+                url = url.trim().replace(/\/+$/, '');
 
-async function getLatestUrl() {
+                if (!/^https?:\/\//i.test(url)) {
+                    throw new Error('Invalid URL in url.txt');
+                }
 
-    const status = document.getElementById('status');
-
-    try {
-
-        // Fetch latest URL directly from GitHub
-        const response = await fetch(
-            URL_FILE + '?t=' + Date.now(),
-            {
-                method: 'GET',
-                cache: 'no-store'
-            }
-        );
-
-        if (!response.ok) {
-            throw new Error('GitHub HTTP ' + response.status);
-        }
-
-        const url = (await response.text())
-            .trim()
-            .replace(/\/+$/, '');
-
-        // Validate URL
-        if (!/^https?:\/\//i.test(url)) {
-            throw new Error('Invalid URL in url.txt');
-        }
-
-        status.textContent = 'Latest URL found. Redirecting...';
-
-        // Redirect to latest Solar Dashboard
-        window.location.replace(url + '/solar');
-
-    } catch (error) {
-
-        console.error('URL fetch error:', error);
-
-        status.textContent =
-            'Connection error. Retrying in 10 seconds...';
-
-        // Retry if GitHub is temporarily unavailable
-        setTimeout(getLatestUrl, 10000);
-    }
-}
-
-// Read live url.txt on every new visit
-getLatestUrl();
-
-</script>
-
+                window.location.replace(url + '/solar');
+            })
+            .catch(error => {
+                document.getElementById('status').textContent =
+                    'Unable to redirect: ' + error.message;
+            });
+    </script>
 </body>
 </html>
