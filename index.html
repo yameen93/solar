@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirecting...</title>
+</head>
+<body>
+    <p id="status">Connecting to Solar Dashboard...</p>
+
+    <script>
+        fetch('./url.txt?t=' + Date.now())
+            .then(response => {
+                if (!response.ok) throw new Error('URL file not found');
+                return response.text();
+            })
+            .then(url => {
+                url = url.trim().replace(/\/+$/, '');
+
+                if (!/^https?:\/\//i.test(url)) {
+                    throw new Error('Invalid URL in url.txt');
+                }
+
+                window.location.replace(url + '/solar');
+            })
+            .catch(error => {
+                document.getElementById('status').textContent =
+                    'Unable to redirect: ' + error.message;
+            });
+    </script>
+</body>
+</html>
