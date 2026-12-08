@@ -9,8 +9,11 @@ app = Flask(__name__)
 # ===== CONFIG =====
 API_URL = "https://api.github.com/repos/yameen93/solar/contents/url.txt"
 
+import os
+
 headers = {
-    "Authorization": "nul"
+    "Authorization": f"Bearer {os.getenv('GITHUB_TOKEN')}",
+    "Accept": "application/vnd.github+json"
 }
 # ==================
 
