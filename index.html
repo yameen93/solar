@@ -3,7 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <title>Solar Dashboard</title>
 
     <style>
@@ -66,16 +65,13 @@ async function getLatestUrl() {
     const status = document.getElementById('status');
 
     try {
-        // Always request the live GitHub file
+
+        // Fetch latest URL directly from GitHub
         const response = await fetch(
-            URL_FILE + '?nocache=' + Date.now(),
+            URL_FILE + '?t=' + Date.now(),
             {
                 method: 'GET',
-                cache: 'no-store',
-                headers: {
-                    'Cache-Control': 'no-cache',
-                    'Pragma': 'no-cache'
-                }
+                cache: 'no-store'
             }
         );
 
@@ -87,31 +83,32 @@ async function getLatestUrl() {
             .trim()
             .replace(/\/+$/, '');
 
+        // Validate URL
         if (!/^https?:\/\//i.test(url)) {
             throw new Error('Invalid URL in url.txt');
         }
 
         status.textContent = 'Latest URL found. Redirecting...';
 
-        // Redirect using the latest live URL
+        // Redirect to latest Solar Dashboard
         window.location.replace(url + '/solar');
 
     } catch (error) {
 
-        status.textContent =
-            'Unable to connect. Retrying in 10 seconds...';
-
         console.error('URL fetch error:', error);
 
+        status.textContent =
+            'Connection error. Retrying in 10 seconds...';
+
+        // Retry if GitHub is temporarily unavailable
         setTimeout(getLatestUrl, 10000);
     }
 }
 
-// Read GitHub url.txt immediately on every visit
+// Read live url.txt on every new visit
 getLatestUrl();
 
 </script>
 
 </body>
 </html>
-
