@@ -1,1 +1,1 @@
-https://abroad-starting-rental-departmental.trycloudflare.com
+https://api.trycloudflare.com
