@@ -1,1 +1,1 @@
-https://imposed-imaging-fashion-rim.trycloudflare.com
+https://api.trycloudflare.com
