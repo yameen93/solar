@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://troops-keep-eating-reading.trycloudflare.com
