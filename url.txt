@@ -1,1 +1,1 @@
-https://armstrong-aid-swaziland-alpha.trycloudflare.com
+https://api.trycloudflare.com
