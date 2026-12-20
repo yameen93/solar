@@ -1,1 +1,1 @@
-https://epic-dental-familiar-multi.trycloudflare.com
+https://api.trycloudflare.com
