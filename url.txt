@@ -1,1 +1,1 @@
-https://resources-mass-projects-external.trycloudflare.com
+https://api.trycloudflare.com
