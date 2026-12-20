@@ -1,1 +1,1 @@
-https://excited-drag-conferences-hometown.trycloudflare.com
+https://api.trycloudflare.com
