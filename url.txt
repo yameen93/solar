@@ -1,1 +1,1 @@
-https://amounts-ing-checkout-versions.trycloudflare.com
+https://api.trycloudflare.com
