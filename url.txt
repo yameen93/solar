@@ -1,1 +1,1 @@
-https://shopping-geneva-lenses-elected.trycloudflare.com
+https://api.trycloudflare.com
