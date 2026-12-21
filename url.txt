@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://frequent-combo-verde-rat.trycloudflare.com
