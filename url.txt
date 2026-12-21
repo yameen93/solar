@@ -1,1 +1,1 @@
-https://listprice-starts-bidder-minimize.trycloudflare.com
+https://api.trycloudflare.com
