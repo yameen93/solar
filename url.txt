@@ -1,1 +1,1 @@
-https://skin-article-doll-outer.trycloudflare.com
+https://api.trycloudflare.com
