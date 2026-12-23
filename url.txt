@@ -1,1 +1,1 @@
-https://mat-ampland-mario-directions.trycloudflare.com
+https://api.trycloudflare.com
