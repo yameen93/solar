@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://inventory-quad-terrorists-cloud.trycloudflare.com
