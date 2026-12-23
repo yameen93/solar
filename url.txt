@@ -1,1 +1,1 @@
-https://infectious-reached-bill-basename.trycloudflare.com
+https://api.trycloudflare.com
