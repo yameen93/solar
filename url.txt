@@ -1,1 +1,1 @@
-https://ear-vocal-monitoring-downloaded.trycloudflare.com
+https://api.trycloudflare.com
