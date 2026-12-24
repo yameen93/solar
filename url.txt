@@ -1,1 +1,1 @@
-https://outreach-camping-corporation-tampa.trycloudflare.com
+https://api.trycloudflare.com
