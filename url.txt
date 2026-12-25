@@ -1,1 +1,1 @@
-https://shakespeare-declined-robinson-troy.trycloudflare.com
+https://api.trycloudflare.com
