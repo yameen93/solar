@@ -1,1 +1,1 @@
-https://millennium-command-challenged-appropriate.trycloudflare.com
+https://api.trycloudflare.com
