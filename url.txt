@@ -1,1 +1,1 @@
-https://heroes-patricia-reveal-bibliographic.trycloudflare.com
+https://api.trycloudflare.com
