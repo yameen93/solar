@@ -1,1 +1,1 @@
-https://pts-den-evaluate-restrict.trycloudflare.com
+https://landscape-score-white-compatibility.trycloudflare.com
