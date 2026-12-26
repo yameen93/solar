@@ -1,1 +1,1 @@
-https://shortcuts-nikon-minimum-pressure.trycloudflare.com
+https://api.trycloudflare.com
