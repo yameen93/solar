@@ -1,1 +1,1 @@
-https://walked-nitrogen-matches-flip.trycloudflare.com
+https://api.trycloudflare.com
